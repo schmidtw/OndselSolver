@@ -40,7 +40,7 @@ namespace MbD {
 		static void runSinglePendulumSimplified();
 		static void runSinglePendulum();
 		static std::shared_ptr<ASMTAssembly> assemblyFromFile(const std::string& fileName);
-		static void runFile(const std::string& chars);
+		static void runFile(const std::string& fileName);
 		static void runDraggingLogTest();
 		static void runDraggingLogTest2();
 		static void runDraggingLogTest3();
